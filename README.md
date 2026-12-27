@@ -317,13 +317,14 @@ User: kube-triage analyze pod failing-app -n prod
 - [x] Hybrid engine: deterministic first → LLM fallback
 
 ### 🔄 Phase 4: TUI & Release (In Progress)
-- [ ] Interactive fix wizard (Bubble Tea)
-- [ ] Dry-run with confirmation prompts
-- [ ] goreleaser configuration
-- [ ] Homebrew tap formula
-- [ ] Installation scripts (Linux/macOS/Windows)
-- [ ] Documentation site
-- [ ] Unit/integration tests (kind-based)
+- [x] Interactive fix wizard (Bubble Tea) — `internal/fixer/wizard.go`
+- [x] Dry-run mode (`--dry-run` shows remediation without executing)
+- [x] goreleaser configuration (`.goreleaser.yaml`, linux/darwin/windows)
+- [ ] Homebrew tap formula — draft in `Formula/kube-triage.rb`, needs real release SHA256s
+- [x] Installation scripts (`scripts/install.sh`, `scripts/install.ps1`)
+- [x] Documentation site (Astro, in `docs/`)
+- [ ] Unit/integration tests (kind-based) — no Go tests yet; rules matcher/loader are the first target
+- [ ] CI workflow (build + vet + test on push/PR)
 
 ---
 
